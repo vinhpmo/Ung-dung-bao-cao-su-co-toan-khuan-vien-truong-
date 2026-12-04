@@ -99,9 +99,10 @@ Truy cập địa chỉ được Expo cung cấp để sử dụng hệ thống.
 
 ## 📞 5. Liên hệ
 
-**Khoa Công nghệ Thông tin – Trường Đại học Đại Nam**
+Nếu có thắc mắc hoặc cần hỗ trợ, vui lòng liên hệ:
+```bash
+📍 Địa chỉ: Hà Đông, Hà Nội
 
-**Đề tài:** Báo cáo sự cố khuôn viên trường
+📧 Email: vinhvh010204@gmail.com
 
-© 2026 – Hệ thống báo cáo sự cố khuôn viên trường
-
+📞 Điện thoại: 0876227692
