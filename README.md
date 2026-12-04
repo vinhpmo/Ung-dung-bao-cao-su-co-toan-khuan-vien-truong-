@@ -12,9 +12,9 @@
 
 <div align="center">
     <p align="center">
-        <img src="dosc/aiotlab_logo.png" alt="AIoTLab Logo" width="170"/>
-        <img src="dosc/fitdnu_logo.png" alt="FIT Logo" width="180"/>
-        <img src="dosc/dnu_logo.png" alt="DaiNam University Logo" width="200"/>
+        <img src="docs/aiotlab_logo.png" alt="AIoTLab Logo" width="170"/>
+        <img src="docs/fitdnu_logo.png" alt="FIT Logo" width="180"/>
+        <img src="docs/dnu_logo.png" alt="DaiNam University Logo" width="200"/>
     </p>
 
 [![AIoTLab](https://img.shields.io/badge/AIoTLab-green?style=for-the-badge)](https://www.facebook.com/DNUAIoTLab)
@@ -50,7 +50,7 @@
 ## 🚀 3. Một số hình ảnh
 
 ### Giao diện đăng nhập
-![Login](docs/images/login.png)
+![Client Interface](docs/dang nhap.png)
 
 ### Giao diện đăng ký
 ![Register](docs/images/register.png)
