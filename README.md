@@ -50,7 +50,7 @@
 ## 🚀 3. Một số hình ảnh
 
 ### Giao diện đăng nhập
-![Client Interface](docs/dang nhap.png)
+<img src="docs/dang nhap.png"/>
 
 ### Giao diện đăng ký
 ![Register](docs/images/register.png)
