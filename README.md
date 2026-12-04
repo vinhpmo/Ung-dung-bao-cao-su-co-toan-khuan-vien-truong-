@@ -53,22 +53,22 @@
 <img src="docs/dang nhap.png"/>
 
 ### Giao diện đăng ký
-![Register](docs/images/register.png)
+<img src="docs/dang ky.png"/>
 
 ### Dashboard thống kê sự cố
-![Dashboard](docs/images/dashboard.png)
+<img src="docs/thong so.png"/>
 
 ### Giao diện tạo báo cáo sự cố
-![Incident Report](docs/images/incident-report.png)
+<img src="docs/bao cao.pngg"/>
 
 ### Bản đồ hiển thị vị trí sự cố
-![Map](docs/images/map.png)
+<img src="docs/bangdo.png"/>
 
 ### Giao diện thông báo và nhắn tin
-![Notification](docs/images/notification-chat.png)
+<img src="docs/chat.png"/>
 
 ### Giao diện đăng ký đặt phòng
-![Room Booking](docs/images/room-booking.png)
+<img src="docs/phong.png"/>
 
 ## 📝 4. Các bước cài đặt
 
